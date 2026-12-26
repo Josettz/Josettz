@@ -2,7 +2,7 @@
 
 **Desarrollador Full Stack** · Ingeniería en Software, UNEMI · Guayaquil, Ecuador
 
-Desarrollo aplicaciones de principio a fin: interfaz, lógica del servidor y base de datos. Mis proyectos incluyen sistemas de gestión, API REST y aplicaciones de visión artificial.
+Desarrollo de aplicaciones web de principio a fin, desde la interfaz hasta el servidor. Diseño e integración de API REST, modelado y consulta de bases de datos relacionales, y desarrollo de soluciones de visión artificial. Código organizado con programación orientada a objetos, principios SOLID y patrones de diseño.
 
 ### Tecnologías
 
