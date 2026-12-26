@@ -14,6 +14,8 @@ Desarrollo de aplicaciones web de principio a fin, desde la interfaz hasta el se
 | **Análisis de datos** | Excel · SPSS |
 | **Nube** | AWS |
 | **Sistemas operativos** | Linux · Windows |
+| **Diseño de interfaces** | Figma |
+| **Calidad y gestión** | QA · Jira |
 | **Herramientas** | Git · GitHub · Docker · VS Code · Notion · Lucidchart |
 | **Asistentes de IA** | Claude · GitHub Copilot · OpenAI Codex · OpenCode |
 
