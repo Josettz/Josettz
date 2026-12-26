@@ -14,7 +14,7 @@ Construyo aplicaciones completas: la interfaz, la lógica del servidor y la base
 
 ### Tecnologías
 
-| | |
+| Área | Uso |
 |:--|:--|
 | **Lenguajes** | Python · JavaScript · SQL · HTML · CSS |
 | **Frameworks y librerías** | Django · Flask · React · Bootstrap · OpenCV |
