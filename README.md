@@ -1,5 +1,3 @@
-# Jose Torres
-
 **Desarrollador Full Stack** · Ingeniería en Software, UNEMI · Guayaquil, Ecuador
 
 Desarrollo de aplicaciones web de principio a fin, desde la interfaz hasta el servidor. Diseño e integración de API REST, modelado y consulta de bases de datos relacionales, y desarrollo de soluciones de visión artificial. Código organizado con programación orientada a objetos, principios SOLID y patrones de diseño.
