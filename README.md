@@ -17,7 +17,7 @@ Desarrollo de aplicaciones web de principio a fin, desde la interfaz hasta el se
 | **Nube** | AWS |
 | **Sistemas operativos** | Linux · Windows |
 | **Herramientas** | Git · GitHub · Docker · VS Code · Notion · Lucidchart |
-| **Asistentes de IA** | Claude · GitHub Copilot · OpenCode · Astra |
+| **Asistentes de IA** | Claude · GitHub Copilot · OpenAI Codex · OpenCode |
 
 ### Certificaciones
 
