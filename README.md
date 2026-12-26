@@ -13,9 +13,7 @@ Desarrollo de aplicaciones web de principio a fin, desde la interfaz hasta el se
 | **Visión artificial** | OpenCV · YOLO · MediaPipe |
 | **Análisis de datos** | Excel · SPSS |
 | **Nube** | AWS |
-| **Sistemas operativos** | Linux · Windows |
-| **Metodologías ágiles** | Scrum · XP · Jira |
-| **Pruebas** | QA |
+| **Metodologías y calidad** | Scrum · XP · Jira · QA |
 | **Diseño** | Figma · Canva |
 | **Herramientas** | Git · GitHub · Docker · VS Code · Notion · Lucidchart |
 | **Asistentes de IA** | Claude · GitHub Copilot · OpenAI Codex · OpenCode |
